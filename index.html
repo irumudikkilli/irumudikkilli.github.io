@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="Research overview and selected publications of Kuppusamy Ravindran, independent researcher.">
+  <title>Kuppusamy Ravindran | Research</title>
+  <style>
+    :root { --ink:#192d31; --muted:#526365; --accent:#2c645c; --paper:#fbfaf5; --line:#d8ddd4; --wash:#e9f0ea; --gold:#b77a3e; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; color:var(--ink); background:var(--paper); font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; line-height:1.65; }
+    a { color:var(--accent); text-decoration-thickness:1px; text-underline-offset:4px; }
+    a:hover { color:#173e39; }
+    a:focus-visible { outline:3px solid var(--gold); outline-offset:4px; }
+    .skip { position:absolute; left:1rem; top:-5rem; background:white; padding:.5rem; z-index:2; }
+    .skip:focus { top:1rem; }
+    .wrap { width:min(1120px,calc(100% - 48px)); margin:auto; }
+    .notice { background:#f3ead8; color:#66471f; padding:.48rem 24px; text-align:center; font-size:.79rem; letter-spacing:.02em; }
+    header { border-bottom:1px solid var(--line); }
+    .topbar { min-height:76px; display:flex; align-items:center; justify-content:space-between; gap:1.5rem; }
+    .brand { color:var(--ink); font-weight:700; text-decoration:none; font-size:.94rem; letter-spacing:.015em; }
+    nav { display:flex; flex-wrap:wrap; gap:1.5rem; font-size:.85rem; }
+    nav a { color:var(--muted); text-decoration:none; }
+    .hero { display:grid; grid-template-columns:minmax(0, 1.3fr) minmax(240px,.7fr); gap:4rem; align-items:center; padding:5.5rem 0 5rem; }
+    .eyebrow { color:var(--accent); font-size:.73rem; font-weight:700; text-transform:uppercase; letter-spacing:.16em; margin:0 0 1.2rem; }
+    h1,h2,h3 { font-family:Georgia,"Times New Roman",serif; font-weight:400; line-height:1.12; letter-spacing:-.025em; }
+    h1 { font-size:clamp(3rem,6.2vw,5.4rem); margin:0; }
+    h1 span { display:block; }
+    .intro { max-width:690px; font-size:clamp(1.05rem,1.5vw,1.23rem); line-height:1.7; margin:1.7rem 0; color:#3f5252; }
+    .hero-links { display:flex; gap:1.5rem; flex-wrap:wrap; font-size:.9rem; font-weight:600; }
+    .illustration { border-left:1px solid var(--line); padding-left:3rem; }
+    .illustration svg { display:block; width:100%; max-width:300px; margin:auto; }
+    .caption { color:var(--muted); font-size:.78rem; max-width:245px; margin:1.3rem auto 0; }
+    section { padding:4.3rem 0; border-top:1px solid var(--line); }
+    .section-head { display:grid; grid-template-columns:1fr 2fr; gap:3rem; margin-bottom:2.4rem; }
+    h2 { font-size:clamp(2rem,3.5vw,3.1rem); margin:0; }
+    .section-head p { color:var(--muted); margin:.25rem 0 0; max-width:700px; }
+    .themes { display:grid; grid-template-columns:repeat(3,1fr); gap:2rem; }
+    .theme { border-top:2px solid var(--accent); padding-top:1.15rem; }
+    .theme .number { font-size:.73rem; color:var(--accent); font-weight:700; letter-spacing:.12em; }
+    h3 { font-size:1.42rem; margin:.55rem 0 .8rem; }
+    .theme p, .atlas p { margin:0; color:var(--muted); font-size:.95rem; }
+    .publication-group { display:grid; grid-template-columns:1fr 2fr; gap:3rem; padding:1.5rem 0; border-top:1px solid var(--line); }
+    .group-label { font-size:.78rem; text-transform:uppercase; letter-spacing:.11em; color:var(--accent); font-weight:700; }
+    .entries { list-style:none; margin:0; padding:0; }
+    .entries li { padding:0 0 1.35rem; margin:0 0 1.35rem; border-bottom:1px solid #e5e8e1; }
+    .entries li:last-child { padding-bottom:0; margin-bottom:0; border:0; }
+    .entries a { font-size:1.04rem; font-weight:600; }
+    .entry-meta { color:var(--muted); font-size:.86rem; margin:.23rem 0 0; }
+    .atlas { background:var(--wash); border:1px solid #d2e0d5; padding:2rem; display:grid; grid-template-columns:1fr 1fr; gap:2.5rem; }
+    .atlas h3 { margin-top:0; font-size:1.8rem; }
+    .atlas p + p { margin-top:1rem; }
+    .resources { list-style:none; padding:0; margin:0; }
+    .resources li + li { border-top:1px solid #cbd9ce; margin-top:1rem; padding-top:1rem; }
+    .resources a { font-weight:600; }
+    .resources span { display:block; color:var(--muted); font-size:.83rem; margin-top:.25rem; }
+    footer { border-top:1px solid var(--line); padding:2rem 0 3rem; color:var(--muted); font-size:.84rem; }
+    footer .wrap { display:flex; justify-content:space-between; gap:1rem; flex-wrap:wrap; }
+    @media(max-width:760px) { .wrap{width:min(100% - 36px,1120px)} .topbar{padding:1.1rem 0; align-items:flex-start; flex-direction:column; gap:.65rem} nav{gap:1rem} .hero{grid-template-columns:1fr; padding:3.5rem 0; gap:2.5rem} .illustration{display:none} .section-head,.publication-group,.atlas{grid-template-columns:1fr;gap:1.2rem} .themes{grid-template-columns:1fr;gap:1.5rem} section{padding:3.1rem 0} }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="wrap topbar">
+      <a class="brand" href="#top">Kuppusamy Ravindran</a>
+      <nav aria-label="Main navigation"><a href="#research">Research</a><a href="#publications">Publications</a><a href="#proof-atlas">Proof Atlas</a><a href="https://orcid.org/0009-0006-3808-8863">ORCID ↗</a></nav>
+    </div>
+  </header>
+  <main id="main">
+    <div class="wrap hero" id="top">
+      <div>
+        <p class="eyebrow">Independent research · Limerick, Ireland</p>
+        <h1>Kuppusamy <span>Ravindran</span></h1>
+        <p class="intro">My research concerns questions of compatibility, structure and proof. I work on combinatorics of the Boolean cube, and on mathematical approaches to coherence and evidence in complex systems.</p>
+        <div class="hero-links"><a href="#publications">Selected publications ↓</a><a href="https://orcid.org/0009-0006-3808-8863">ORCID: 0009-0006-3808-8863 ↗</a></div>
+      </div>
+      <div class="illustration" aria-hidden="true">
+        <svg viewBox="0 0 300 255" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M45 63 150 12 255 63v120l-105 60L45 183V63Zm0 0 105 64 105-64M150 127v116M45 183l105-60 105 60M150 12v111" stroke="#75988a" stroke-width="1.2"/>
+          <path d="M45 63 150 127 255 63M45 183l105-60 105 60" stroke="#2c645c" stroke-width="2.3"/>
+          <circle cx="45" cy="63" r="5" fill="#2c645c"/><circle cx="150" cy="12" r="5" fill="#2c645c"/><circle cx="255" cy="63" r="5" fill="#2c645c"/><circle cx="45" cy="183" r="5" fill="#2c645c"/><circle cx="150" cy="127" r="6" fill="#b77a3e"/><circle cx="255" cy="183" r="5" fill="#2c645c"/><circle cx="150" cy="243" r="5" fill="#2c645c"/>
+        </svg>
+        <p class="caption">Questions about parts, their intersections and the whole occur throughout this work.</p>
+      </div>
+    </div>
+    <section id="research"><div class="wrap">
+      <div class="section-head"><h2>Research</h2><p>My work brings together finite mathematics and questions about how evidence is assembled and assessed. The projects below are related in outlook, but each has its own definitions and results.</p></div>
+      <div class="themes">
+        <article class="theme"><span class="number">01 / COMBINATORICS</span><h3>Sets and the Boolean cube</h3><p>I study pairs of sets, partitions and covers of Boolean cubes, including how local restrictions affect the structure of a family.</p></article>
+        <article class="theme"><span class="number">02 / COHERENCE</span><h3>Compatibility and evidence</h3><p>I study mathematical descriptions of coherence, the relationship between observations, and ways to identify and repair conflicts.</p></article>
+        <article class="theme"><span class="number">03 / VERIFICATION</span><h3>Proofs and computation</h3><p>Some finite questions call for computation as well as proof. I am interested in making the calculations and their supporting records available for inspection.</p></article>
+      </div>
+    </div></section>
+    <section id="publications"><div class="wrap">
+      <div class="section-head"><h2>Selected work</h2><p>Journal articles and author preprints are listed separately. The links lead to the publisher or the public record for each work.</p></div>
+      <div class="publication-group"><div class="group-label">Journal articles</div><ul class="entries">
+        <li><a href="https://doi.org/10.1007/s12572-026-00438-w">Thinai coherence geometry</a><p class="entry-meta">International Journal of Advances in Engineering Sciences and Applied Mathematics · 2026</p></li>
+        <li><a href="https://doi.org/10.1007/s12572-026-00449-7">Quotient-effect coherence and repair for multi-observer diagnostic systems</a><p class="entry-meta">International Journal of Advances in Engineering Sciences and Applied Mathematics · 2026</p></li>
+      </ul></div>
+      <div class="publication-group"><div class="group-label">Preprints</div><ul class="entries">
+        <li><a href="https://doi.org/10.5281/zenodo.22947782">Constant capture counts and witnessed realization on the Boolean cube</a><p class="entry-meta">Author preprint · Zenodo</p></li>
+        <li><a href="https://doi.org/10.5281/zenodo.22948084">Rank bounds and restoration in two-block cube covers</a><p class="entry-meta">Author preprint · Zenodo</p></li>
+        <li><a href="https://doi.org/10.5281/zenodo.22947128">Periods and affine structure of two-trace masks</a><p class="entry-meta">Author preprint · Zenodo</p></li>
+        <li><a href="https://doi.org/10.5281/zenodo.22174995">The two-trace partition number of the Boolean cube: the exact value χ₄ = 6</a><p class="entry-meta">Earlier author preprint · Zenodo</p></li>
+        <li><a href="https://doi.org/10.5281/zenodo.23167097">Variable Elimination for Prime-Implicate 0-1 Relaxations of Boolean Constraints</a><p class="entry-meta">Author preprint · Zenodo</p></li>
+        <li><a href="https://doi.org/10.5281/zenodo.24014010">Test Selection for AI Agents under Shrinking Permissions: Strategy Synthesis and Complexity</a><p class="entry-meta">Author preprint · Zenodo</p></li>
+      </ul></div>
+    </div></section>
+    <section id="proof-atlas"><div class="wrap">
+      <div class="section-head"><h2>Proof Atlas</h2><p>Research should be open to checking. Proof Atlas is my protected environment for organising and examining selected mathematical evidence.</p></div>
+      <div class="atlas">
+        <div><h3>Evidence alongside the mathematics</h3><p>The aim is to make the relationship between a claim, its supporting material and the checks performed easier to follow. In one example, selected cases from a finite certificate have been checked; those checks do not verify the entire certificate or replace a proof.</p><p>Proof Atlas requires authorised sign-in. The related public records listed here can be read independently of the application.</p></div>
+        <div><p class="eyebrow">Related public material</p><ul class="resources">
+          <li><a href="https://doi.org/10.5281/zenodo.22174995">The two-trace partition number of the Boolean cube</a><span>Author preprint on the underlying mathematical question.</span></li>
+          <li><a href="https://doi.org/10.5281/zenodo.21425638">Exact certificate for χ₄ = 6</a><span>Certificate dataset associated with the preprint.</span></li>
+        </ul></div>
+      </div>
+    </div></section>
+  </main>
+  <footer><div class="wrap"><span>Kuppusamy Ravindran · Independent researcher</span><a href="https://orcid.org/0009-0006-3808-8863">ORCID profile ↗</a></div></footer>
+</body>
+</html>
