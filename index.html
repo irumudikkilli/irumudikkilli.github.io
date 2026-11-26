@@ -4,8 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light">
-  <meta name="description" content="Research overview and selected publications of Kuppusamy Ravindran, independent researcher.">
-  <title>Kuppusamy Ravindran | Research</title>
+  <meta name="description" content="Research overview, books, publications, preprints, and open verification records of Kuppusamy Ravindran.">
+  <link rel="canonical" href="https://irumudikkilli.github.io/">
+  <title>Kuppusamy Ravindran | Research &amp; Publications</title>
   <style>
     :root { --ink:#192d31; --muted:#526365; --accent:#2c645c; --paper:#fbfaf5; --line:#d8ddd4; --wash:#e9f0ea; --gold:#b77a3e; }
     * { box-sizing:border-box; }
@@ -17,12 +18,12 @@
     .skip { position:absolute; left:1rem; top:-5rem; background:white; padding:.5rem; z-index:2; }
     .skip:focus { top:1rem; }
     .wrap { width:min(1120px,calc(100% - 48px)); margin:auto; }
-    .notice { background:#f3ead8; color:#66471f; padding:.48rem 24px; text-align:center; font-size:.79rem; letter-spacing:.02em; }
     header { border-bottom:1px solid var(--line); }
     .topbar { min-height:76px; display:flex; align-items:center; justify-content:space-between; gap:1.5rem; }
     .brand { color:var(--ink); font-weight:700; text-decoration:none; font-size:.94rem; letter-spacing:.015em; }
     nav { display:flex; flex-wrap:wrap; gap:1.5rem; font-size:.85rem; }
     nav a { color:var(--muted); text-decoration:none; }
+    nav a:hover { color:var(--ink); }
     .hero { display:grid; grid-template-columns:minmax(0, 1.3fr) minmax(240px,.7fr); gap:4rem; align-items:center; padding:5.5rem 0 5rem; }
     .eyebrow { color:var(--accent); font-size:.73rem; font-weight:700; text-transform:uppercase; letter-spacing:.16em; margin:0 0 1.2rem; }
     h1,h2,h3 { font-family:Georgia,"Times New Roman",serif; font-weight:400; line-height:1.12; letter-spacing:-.025em; }
@@ -45,9 +46,11 @@
     .publication-group { display:grid; grid-template-columns:1fr 2fr; gap:3rem; padding:1.5rem 0; border-top:1px solid var(--line); }
     .group-label { font-size:.78rem; text-transform:uppercase; letter-spacing:.11em; color:var(--accent); font-weight:700; }
     .entries { list-style:none; margin:0; padding:0; }
-    .entries li { padding:0 0 1.35rem; margin:0 0 1.35rem; border-bottom:1px solid #e5e8e1; }
+    .entries li { padding:0 0 1.25rem; margin:0 0 1.25rem; border-bottom:1px solid #e5e8e1; }
     .entries li:last-child { padding-bottom:0; margin-bottom:0; border:0; }
-    .entries a { font-size:1.04rem; font-weight:600; }
+    .entries a { font-size:1.03rem; font-weight:600; }
+    .entries .inline-link { font-size:inherit; font-weight:500; }
+    .entry-title { font-size:1.03rem; font-weight:600; color:var(--ink); }
     .entry-meta { color:var(--muted); font-size:.86rem; margin:.23rem 0 0; }
     .atlas { background:var(--wash); border:1px solid #d2e0d5; padding:2rem; display:grid; grid-template-columns:1fr 1fr; gap:2.5rem; }
     .atlas h3 { margin-top:0; font-size:1.8rem; }
@@ -57,7 +60,8 @@
     .resources a { font-weight:600; }
     .resources span { display:block; color:var(--muted); font-size:.83rem; margin-top:.25rem; }
     footer { border-top:1px solid var(--line); padding:2rem 0 3rem; color:var(--muted); font-size:.84rem; }
-    footer .wrap { display:flex; justify-content:space-between; gap:1rem; flex-wrap:wrap; }
+    footer .foot-row { display:flex; justify-content:space-between; gap:1rem; flex-wrap:wrap; }
+    footer .indep { margin-top:.85rem; font-size:.8rem; color:var(--muted); max-width:880px; }
     @media(max-width:760px) { .wrap{width:min(100% - 36px,1120px)} .topbar{padding:1.1rem 0; align-items:flex-start; flex-direction:column; gap:.65rem} nav{gap:1rem} .hero{grid-template-columns:1fr; padding:3.5rem 0; gap:2.5rem} .illustration{display:none} .section-head,.publication-group,.atlas{grid-template-columns:1fr;gap:1.2rem} .themes{grid-template-columns:1fr;gap:1.5rem} section{padding:3.1rem 0} }
   </style>
 </head>
@@ -66,7 +70,7 @@
   <header>
     <div class="wrap topbar">
       <a class="brand" href="#top">Kuppusamy Ravindran</a>
-      <nav aria-label="Main navigation"><a href="#research">Research</a><a href="#publications">Publications</a><a href="#proof-atlas">Proof Atlas</a><a href="https://orcid.org/0009-0006-3808-8863">ORCID ↗</a></nav>
+      <nav aria-label="Main navigation"><a href="./books/">Books</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#software">Software &amp; Data</a><a href="#proof-atlas">Proof Atlas</a><a href="https://orcid.org/0009-0006-3808-8863">ORCID ↗</a></nav>
     </div>
   </header>
   <main id="main">
@@ -74,8 +78,8 @@
       <div>
         <p class="eyebrow">Independent research · Limerick, Ireland</p>
         <h1>Kuppusamy <span>Ravindran</span></h1>
-        <p class="intro">My research concerns questions of compatibility, structure and proof. I work on combinatorics of the Boolean cube, and on mathematical approaches to coherence and evidence in complex systems.</p>
-        <div class="hero-links"><a href="#publications">Selected publications ↓</a><a href="https://orcid.org/0009-0006-3808-8863">ORCID: 0009-0006-3808-8863 ↗</a></div>
+        <p class="intro">My research concerns questions of compatibility, structure and proof. I work on combinatorics of the Boolean cube, effect algebras, and mathematical approaches to coherence, provenance, and repair in complex systems.</p>
+        <div class="hero-links"><a href="./books/">Books &amp; companion films →</a><a href="#publications">Publications &amp; preprints ↓</a><a href="https://orcid.org/0009-0006-3808-8863">ORCID: 0009-0006-3808-8863 ↗</a></div>
       </div>
       <div class="illustration" aria-hidden="true">
         <svg viewBox="0 0 300 255" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -86,29 +90,65 @@
         <p class="caption">Questions about parts, their intersections and the whole occur throughout this work.</p>
       </div>
     </div>
+
     <section id="research"><div class="wrap">
-      <div class="section-head"><h2>Research</h2><p>My work brings together finite mathematics and questions about how evidence is assembled and assessed. The projects below are related in outlook, but each has its own definitions and results.</p></div>
+      <div class="section-head"><h2>Research</h2><p>My work brings together finite mathematics, ordered algebraic structures, and questions about how evidence is assembled and assessed. Each project has its own definitions, proofs, and scope.</p></div>
       <div class="themes">
-        <article class="theme"><span class="number">01 / COMBINATORICS</span><h3>Sets and the Boolean cube</h3><p>I study pairs of sets, partitions and covers of Boolean cubes, including how local restrictions affect the structure of a family.</p></article>
-        <article class="theme"><span class="number">02 / COHERENCE</span><h3>Compatibility and evidence</h3><p>I study mathematical descriptions of coherence, the relationship between observations, and ways to identify and repair conflicts.</p></article>
-        <article class="theme"><span class="number">03 / VERIFICATION</span><h3>Proofs and computation</h3><p>Some finite questions call for computation as well as proof. I am interested in making the calculations and their supporting records available for inspection.</p></article>
+        <article class="theme"><span class="number">01 / COMBINATORICS</span><h3>Sets, graphs, and the Boolean cube</h3><p>I study pairs of sets, biclique semisaturation, and partitions and irredundant covers of Boolean cubes, including how local restrictions and variable elimination affect global structure.</p></article>
+        <article class="theme"><span class="number">02 / COHERENCE &amp; EFFECT ALGEBRAS</span><h3>Compatibility, states, and repair</h3><p>From subdirect decompositions and states on effect algebras to simplicial nerves and signed clauses, I study when partial observations admit a common account and how obstructions are priced and repaired.</p></article>
+        <article class="theme"><span class="number">03 / VERIFICATION</span><h3>Proofs and standalone checkers</h3><p>Where finite questions call for computation alongside written proof, censuses and certificates are paired with standalone verification programs separate from the search code.</p></article>
       </div>
     </div></section>
+
     <section id="publications"><div class="wrap">
-      <div class="section-head"><h2>Selected work</h2><p>Journal articles and author preprints are listed separately. The links lead to the publisher or the public record for each work.</p></div>
-      <div class="publication-group"><div class="group-label">Journal articles</div><ul class="entries">
-        <li><a href="https://doi.org/10.1007/s12572-026-00438-w">Thinai coherence geometry</a><p class="entry-meta">International Journal of Advances in Engineering Sciences and Applied Mathematics · 2026</p></li>
-        <li><a href="https://doi.org/10.1007/s12572-026-00449-7">Quotient-effect coherence and repair for multi-observer diagnostic systems</a><p class="entry-meta">International Journal of Advances in Engineering Sciences and Applied Mathematics · 2026</p></li>
+      <div class="section-head"><h2>Publications &amp; preprints</h2><p>Books, peer-reviewed journal articles, open preprints, and verification artifacts are listed in separate categories below, matching the public <a href="https://orcid.org/0009-0006-3808-8863">ORCID record</a>.</p></div>
+
+      <div class="publication-group" id="books"><div class="group-label">Books</div><ul class="entries">
+        <li><a href="./books/#landscape">The Landscape Is the Meaning: Sangam Poetics, the Geometry of Coherence, and a Field Course in AI</a><p class="entry-meta">274 pp. · Submitted to Amazon KDP (Kindle, Paperback &amp; Hardcover in review) · <a class="inline-link" href="./books/sampler/TheLandscapeIsTheMeaning-Sample.pdf">Sample excerpt (PDF, 38 pp.)</a> · <a class="inline-link" href="./books/#films">Companion films</a></p></li>
+        <li><a href="./books/#geometry">Geometry of Coherence: Constraints, Compatibility, and Repair</a><p class="entry-meta">Undergraduate textbook · Forthcoming from Ane Publishers and Distributors LLP · © 2027 Kuppusamy Ravindran</p></li>
+        <li><a href="https://doi.org/10.1201/9780203742020">Probability for Analysts</a><p class="entry-meta">Karl R. Stromberg and Kuppusamy Ravindran (based on lecture notes taken and processed by Kuppusamy Ravindran) · Chapman &amp; Hall Probability Series, 330 pp. · 1994</p></li>
       </ul></div>
-      <div class="publication-group"><div class="group-label">Preprints</div><ul class="entries">
-        <li><a href="https://doi.org/10.5281/zenodo.22947782">Constant capture counts and witnessed realization on the Boolean cube</a><p class="entry-meta">Author preprint · Zenodo</p></li>
-        <li><a href="https://doi.org/10.5281/zenodo.22948084">Rank bounds and restoration in two-block cube covers</a><p class="entry-meta">Author preprint · Zenodo</p></li>
-        <li><a href="https://doi.org/10.5281/zenodo.22947128">Periods and affine structure of two-trace masks</a><p class="entry-meta">Author preprint · Zenodo</p></li>
-        <li><a href="https://doi.org/10.5281/zenodo.22174995">The two-trace partition number of the Boolean cube: the exact value χ₄ = 6</a><p class="entry-meta">Earlier author preprint · Zenodo</p></li>
-        <li><a href="https://doi.org/10.5281/zenodo.23167097">Variable Elimination for Prime-Implicate 0-1 Relaxations of Boolean Constraints</a><p class="entry-meta">Author preprint · Zenodo</p></li>
-        <li><a href="https://doi.org/10.5281/zenodo.24014010">Test Selection for AI Agents under Shrinking Permissions: Strategy Synthesis and Complexity</a><p class="entry-meta">Author preprint · Zenodo</p></li>
+
+      <div class="publication-group"><div class="group-label">Journal articles</div><ul class="entries">
+        <li><a href="https://doi.org/10.1007/s12572-026-00449-7">Quotient-effect coherence and repair for multi-observer diagnostic systems</a><p class="entry-meta">International Journal of Advances in Engineering Sciences and Applied Mathematics · 2026</p></li>
+        <li><a href="https://doi.org/10.1007/s12572-026-00438-w">Thinai coherence geometry</a><p class="entry-meta">International Journal of Advances in Engineering Sciences and Applied Mathematics 18(3), 242–256 · 2026</p></li>
+        <li><a href="https://doi.org/10.1023/a:1026637928079">States on Effect Algebras That Have the ϕ-Symmetry Property</a><p class="entry-meta">International Journal of Theoretical Physics 37(1), 175–181 · 1998</p></li>
+        <li><a href="https://doi.org/10.1080/00036818608839583">On the p-Version of the Finite Element Method for the Nonstationary Stokes Problem</a><p class="entry-meta">With V. Subba Rao · Applicable Analysis 21(1–2), 55–69 · 1986</p></li>
+      </ul></div>
+
+      <div class="publication-group"><div class="group-label">Preprints &amp; research notes</div><ul class="entries">
+        <li><a href="https://pith.science/preprint/local-test-probabilities-without-a-common-order-representation-de2xjd">Local test probabilities without a common order representation</a><p class="entry-meta">Author preprint · Pith (math.CO, v1) · November 2026</p></li>
+        <li><a href="https://doi.org/10.5281/zenodo.24437786">Biclique Semisaturation and Bipartite Complement Bounds</a><p class="entry-meta">Author preprint · Zenodo · November 2026</p></li>
+        <li><a href="https://doi.org/10.5281/zenodo.24014010">Test Selection for AI Agents under Shrinking Permissions: Strategy Synthesis and Complexity</a><p class="entry-meta">Author preprint · Zenodo · November 2026</p></li>
+        <li><a href="https://doi.org/10.5281/zenodo.23167097">Variable Elimination for Prime-Implicate 0-1 Relaxations of Boolean Constraints</a><p class="entry-meta">Author preprint (v1.1.0) · Zenodo · October 2026</p></li>
+        <li><a href="https://doi.org/10.5281/zenodo.22948084">Rank bounds and restoration in two-block cube covers</a><p class="entry-meta">Author preprint · Zenodo &amp; <a class="inline-link" href="https://hal.science/hal-05767095">HAL (hal-05767095)</a> · 2026</p></li>
+        <li><a href="https://doi.org/10.5281/zenodo.22947782">Constant capture counts and witnessed realization on the Boolean cube</a><p class="entry-meta">Author preprint · Zenodo · September 2026 · <a class="inline-link" href="https://doi.org/10.5281/zenodo.22758028">Quantitative companion</a></p></li>
+        <li><a href="https://doi.org/10.5281/zenodo.22947128">Periods and affine structure of two-trace masks</a><p class="entry-meta">Author preprint · Zenodo · September 2026</p></li>
+        <li><a href="https://doi.org/10.5281/zenodo.22836602">Hidden-Width Fibers, Minimal Unsat CNFs, and Global Cylinders</a><p class="entry-meta">Technical note &amp; standalone verifier (v1.0.1) · Zenodo · September 2026</p></li>
+        <li><a href="https://doi.org/10.5281/zenodo.22809426">Classical Minor Obstructions in a Nine-Region Census of Two-Layer Cube-Ideal Gluing</a><p class="entry-meta">Author preprint · Zenodo · September 2026</p></li>
+        <li><a href="https://doi.org/10.5281/zenodo.22774874">Phase faces and acyclic sets in the eight-dimensional cube</a><p class="entry-meta">Research note · Zenodo · September 2026</p></li>
+        <li><a href="https://doi.org/10.5281/zenodo.21361706">Two-Sided Admission Constraints: Rejection Intervals, Source Witnesses, and Edit Repair</a><p class="entry-meta">Author preprint · Zenodo · July 2026</p></li>
+        <li><a href="https://doi.org/10.5281/zenodo.22174995">The two-trace partition number of the Boolean cube: the exact value χ₄ = 6</a><p class="entry-meta">Earlier author preprint (v1.1) · Zenodo · July 2026</p></li>
+        <li><a href="https://doi.org/10.5281/zenodo.21471327">Exact Defects in Irredundant Two-Block Covers of the Boolean Cube</a><p class="entry-meta">Earlier author preprint · Zenodo · July 2026</p></li>
+      </ul></div>
+
+      <div class="publication-group" id="software"><div class="group-label">Software, certificates &amp; datasets</div><ul class="entries">
+        <li><a href="https://doi.org/10.5281/zenodo.23729374">Reproducibility and verification records for the maximum irredundant cover of Q₄ × Q₆</a><p class="entry-meta">Software &amp; verification records · Zenodo · October 2026</p></li>
+        <li><a href="https://doi.org/10.5281/zenodo.23196295">Signed Admission Geometry — Computational Census</a><p class="entry-meta">Software &amp; exact rational census (v1.1.0) · Zenodo &amp; <a class="inline-link" href="https://github.com/irumudikkilli/landscape-census-repo">GitHub</a> · October 2026</p></li>
+        <li><a href="https://doi.org/10.5281/zenodo.21362847">A Finite Atlas for One-Hidden Seam Fibers in Signed Boolean Ideal Lifts</a><p class="entry-meta">Dataset (v1.1.0) · Zenodo · 2026</p></li>
+        <li><a href="https://doi.org/10.5281/zenodo.21425638">Exact certificate for χ₄ = 6 in the two-trace mask partition problem</a><p class="entry-meta">Certificate dataset (v1.0.1) · Zenodo · July 2026</p></li>
+        <li><a href="https://doi.org/10.5281/zenodo.21462225">Electronic supplement to “Exact Defects in Irredundant Two-Block Covers of the Boolean Cube”</a><p class="entry-meta">Software supplement (v0.1.0) · Zenodo · July 2026</p></li>
+        <li><a href="https://doi.org/10.5281/zenodo.21286664">Anytime-valid Field Observatory</a><p class="entry-meta">Laboratory protocol &amp; evidence-recording software (v0.1.0) · Zenodo · July 2026</p></li>
+        <li><a href="https://doi.org/10.5281/zenodo.21286512">One System, Five Landscapes</a><p class="entry-meta">Executable book companion (v1.0.0) · Zenodo · July 2026</p></li>
+      </ul></div>
+
+      <div class="publication-group"><div class="group-label">Dissertation &amp; conference proceedings</div><ul class="entries">
+        <li><span class="entry-title">On a Structure Theory of Effect Algebras</span><p class="entry-meta">PhD dissertation · Kansas State University · 1996</p></li>
+        <li><a href="https://jointmathematicsmeetings.org/meetings/national/jmm-archive/1908_program_wednesday.html">Subdirect Product Decompositions for Two Classes of Effect Algebras</a><p class="entry-meta">AMS Session on Ordered Algebraic Structures (908-99-542), Joint Mathematics Meetings, Orlando · January 1996</p></li>
+        <li><span class="entry-title">Finite Element and Analytical Modeling of a Surface-Driven Rotary Electrostatic Micromotor</span><p class="entry-meta">With B. C. Rao, R. X. Gao, C. L. Rambin, and R. O. Warrington · ASME International Mechanical Engineering Congress and Exposition, pp. 663–670 · 1994</p></li>
       </ul></div>
     </div></section>
+
     <section id="proof-atlas"><div class="wrap">
       <div class="section-head"><h2>Proof Atlas</h2><p>Research should be open to checking. Proof Atlas is my protected environment for organising and examining selected mathematical evidence.</p></div>
       <div class="atlas">
@@ -120,6 +160,14 @@
       </div>
     </div></section>
   </main>
-  <footer><div class="wrap"><span>Kuppusamy Ravindran · Independent researcher</span><a href="https://orcid.org/0009-0006-3808-8863">ORCID profile ↗</a></div></footer>
+  <footer>
+    <div class="wrap">
+      <div class="foot-row">
+        <span>Kuppusamy Ravindran · Independent researcher, Limerick, Ireland</span>
+        <span><a href="./books/">Books</a> · <a href="https://github.com/irumudikkilli">GitHub ↗</a> · <a href="https://orcid.org/0009-0006-3808-8863">ORCID ↗</a></span>
+      </div>
+      <p class="indep">All research, books, preprints, films, and software linked here are prepared independently in a personal capacity and do not represent the views, policies, systems, or datasets of the Office of the Revenue Commissioners or the Irish Civil Service.</p>
+    </div>
+  </footer>
 </body>
 </html>
