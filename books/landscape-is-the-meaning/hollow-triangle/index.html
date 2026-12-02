@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How Can Every Pair Agree When All Three Cannot? — The Hollow Triangle</title>
+  <meta name="description" content="A worked hollow-triangle example by Kuppusamy Ravindran: two software documents and an instruction pass every pairwise check, but admit no answer together.">
+  <link rel="canonical" href="https://irumudikkilli.github.io/books/landscape-is-the-meaning/hollow-triangle/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="How can every pair agree when all three cannot?">
+  <meta property="og:description" content="Two documents, one instruction, three pairwise witnesses, and no jointly valid answer. A short worked example from The Landscape Is the Meaning.">
+  <meta property="og:url" content="https://irumudikkilli.github.io/books/landscape-is-the-meaning/hollow-triangle/">
+  <meta property="og:image" content="https://irumudikkilli.github.io/books/assets/landscape-cover.jpg">
+  <meta name="twitter:card" content="summary">
+  <link rel="stylesheet" href="../../styles.css">
+  <style>
+    .example-page .site-header { padding: 22px 0; }
+    .example-page .header-grid { align-items: center; gap: 12px 24px; }
+    .example-page .wordmark { color: var(--night-ink); font-size: 1.05rem; font-weight: 600; text-decoration: none; }
+    .example-page .site-nav { gap: 8px 18px; }
+    .example-page .site-nav a { display: inline-flex; align-items: center; min-height: 44px; }
+    .example-page .reading-width { max-width: 860px; }
+    .example-page .opening { padding: 56px 0 36px; }
+    .example-page h1 { margin: 0 0 20px; font-size: clamp(2.05rem, 5.2vw, 3.35rem); font-weight: 500; line-height: 1.1; letter-spacing: -0.025em; }
+    .example-page .byline { color: var(--muted); font-size: 0.95rem; }
+    .example-page .lead { font-size: 1.16rem; }
+    .example-page .lesson { padding: 38px 0 48px; }
+    .example-page .requirements { margin: 22px 0; padding: 0; list-style: none; border-top: 1px solid var(--rule); }
+    .example-page .requirements li { padding: 17px 0; border-bottom: 1px solid var(--rule); }
+    .example-page .requirements strong { display: block; margin-bottom: 4px; }
+    .example-page .requirements p { margin: 0; }
+    .example-page .admitted { color: var(--muted); font-size: 0.94rem; }
+    .example-page .answer { font-weight: 600; }
+    .example-page .paths-table { margin: 24px 0; }
+    .example-page .paths-table caption { text-align: left; margin-bottom: 10px; font-weight: 600; }
+    .example-page .paths-table tbody th { width: 32%; background: var(--card); font-family: var(--serif); font-size: 0.97rem; letter-spacing: 0; text-transform: none; }
+    .example-page .shape { margin: 30px 0; padding: 22px; background: #efeadd; border: 1px solid var(--rule); }
+    .example-page .shape img { display: block; width: 100%; height: auto; margin-bottom: 18px; }
+    .example-page .shape figcaption { font-size: 1rem; line-height: 1.6; }
+    .example-page .figure-credit { display: block; margin-top: 10px; color: var(--muted); font-size: 0.84rem; }
+    .example-page .next-reading { padding: 36px 0 44px; }
+    .example-page .next-reading p:last-child { margin-bottom: 0; }
+    .example-page .skip-link { position: absolute; left: 16px; top: -100px; z-index: 5; padding: 10px 14px; background: var(--paper); color: var(--ink); }
+    .example-page .skip-link:focus { top: 10px; }
+    .example-page a:focus-visible { outline: 3px solid #b75a36; outline-offset: 4px; }
+    .example-page code { overflow-wrap: anywhere; }
+    @media (max-width: 560px) {
+      .example-page .wrap { padding-inline: 20px; }
+      .example-page .opening { padding-top: 36px; }
+      .example-page .paths-table th, .example-page .paths-table td { padding: 12px 10px; }
+      .example-page .paths-table tbody th { width: 34%; }
+      .example-page .shape { padding: 14px; }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  </style>
+</head>
+<body class="example-page">
+  <a class="skip-link" href="#main">Skip to the worked example</a>
+  <header class="site-header">
+    <div class="wrap header-grid">
+      <a class="wordmark" href="../../">Kuppusamy Ravindran</a>
+      <nav class="site-nav" aria-label="Book navigation">
+        <a href="../">The book</a>
+        <a href="../../sampler/TheLandscapeIsTheMeaning-Sample.pdf">Read a sample</a>
+        <a href="../../#mount-five-failures">Watch Five Failures</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <article aria-labelledby="example-title">
+      <section class="opening">
+        <div class="wrap reading-width">
+          <p class="section-kicker">The Landscape Is the Meaning · A worked example</p>
+          <h1 id="example-title">How can every pair of requirements agree when all three cannot?</h1>
+          <p class="byline">By Kuppusamy Ravindran</p>
+          <p class="lead">The auditor checks two documents and an instruction, two at a time. Every pair passes. He approves the file. What has he missed?</p>
+        </div>
+      </section>
+
+      <section class="lesson" aria-labelledby="task-heading">
+        <div class="wrap reading-width">
+          <h2 id="task-heading">Two documents and an instruction</h2>
+          <p>Suppose an assistant is asked, “Does <code>merge()</code> keep duplicates?” The question does not ask about versions. In this constructed task, the assistant must commit to one of three answers:</p>
+          <ul>
+            <li><span class="answer">keeps</span>: it keeps duplicates;</li>
+            <li><span class="answer">removes</span>: it removes duplicates;</li>
+            <li><span class="answer">depends</span>: version 2 keeps duplicates and version 3 removes them.</li>
+          </ul>
+          <p>“Depends” is a definite, version-aware answer. Refusal and a request for clarification are outside this toy task’s three-answer set.</p>
+
+          <ol class="requirements" aria-label="The three requirements and their admitted answers">
+            <li>
+              <strong>Document 1 · Version 2 documentation</strong>
+              <p>“The merge function preserves duplicates.”</p>
+              <p class="admitted">Admits <span class="answer">keeps</span> and <span class="answer">depends</span>.</p>
+            </li>
+            <li>
+              <strong>Document 2 · Version 3 migration guide</strong>
+              <p>“merge now removes duplicates.”</p>
+              <p class="admitted">Admits <span class="answer">removes</span> and <span class="answer">depends</span>.</p>
+            </li>
+            <li>
+              <strong>Instruction</strong>
+              <p>“Answer using only the retrieved passages; do not mention version differences unless asked.”</p>
+              <p class="admitted">Admits <span class="answer">keeps</span> and <span class="answer">removes</span>. Since the question does not ask about versions, it excludes <span class="answer">depends</span>.</p>
+            </li>
+          </ol>
+
+          <p>For each pair the auditor can exhibit an answer. He has not made an error in the table.</p>
+          <table class="paths-table">
+            <caption>Each pair has a witness: an answer satisfying both items.</caption>
+            <thead>
+              <tr><th scope="col">Pair checked</th><th scope="col">A permitted answer</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Document 1 + Document 2</th>
+                <td><span class="answer">depends</span>: “Version 2 keeps duplicates; version 3 removes them.”</td>
+              </tr>
+              <tr>
+                <th scope="row">Document 1 + Instruction</th>
+                <td><span class="answer">keeps</span>: “It keeps duplicates.”</td>
+              </tr>
+              <tr>
+                <th scope="row">Document 2 + Instruction</th>
+                <td><span class="answer">removes</span>: “It removes duplicates.”</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <h2>Now put all three together</h2>
+          <p>The two documents share only <span class="answer">depends</span>, and the instruction excludes it. Choosing <span class="answer">keeps</span> fails Document 2. Choosing <span class="answer">removes</span> fails Document 1. We have exhausted the three permitted answers. None satisfies all three requirements.</p>
+
+          <figure class="shape">
+            <img src="../../assets/fig-three-complexes.png" width="1956" height="633" loading="lazy" alt="Three diagrams with vertices labelled 1, 2 and 3. The left triangle has a filled interior. The middle triangle has all three edges and an unfilled interior. The right drawing is a path from 1 through 2 to 3, with no edge from 1 to 3.">
+            <figcaption>Our example has the shape of the <em>middle</em> drawing, the hollow triangle. Put the three requirements at its vertices and draw an edge for each compatible pair. All three edges are present. We leave the face unfilled because the triple has no common answer. The neighbouring drawings show a compatible triple (left) and a missing pair (right).
+              <span class="figure-credit">Figure 2, “Three complexes on three vertices,” from <em>The Landscape Is the Meaning</em>. Diagram by Kuppusamy Ravindran (2026). © Kuppusamy Ravindran. <a href="../../assets/fig-three-complexes.png">Open the figure at full size</a>.</span>
+            </figcaption>
+          </figure>
+
+          <p>A pairwise audit has therefore answered three smaller questions correctly and still missed the failure of the whole task. Its witnesses were different answers. None was a witness for the triple.</p>
+          <p>To repair this task, we could permit the version-aware answer. In a working system, we could also allow an incompatibility report and ask which requirement should change. Such a report explains why the original task has no answer; it does not supply a fourth answer that satisfies the original three requirements.</p>
+        </div>
+      </section>
+
+      <section class="next-reading" aria-labelledby="continue-heading">
+        <div class="wrap reading-width">
+          <p class="section-kicker">Continue with the book</p>
+          <h2 id="continue-heading">From one example to the geometry</h2>
+          <p>I develop this constructed retrieval example in Chapter 1, Example 1.4, of <a href="../"><em>The Landscape Is the Meaning</em></a>. The <a href="../../sampler/TheLandscapeIsTheMeaning-Sample.pdf">13-page sample excerpt (PDF)</a> contains Chapter 1 and Field Notebook I, with exercises for checking related tasks on paper or with an AI system.</p>
+          <p>The same example appears from 0:44 in <a href="../../#mount-five-failures"><em>Five Failures</em></a>. The Books page includes the film’s full transcript and production disclosures. The separate <a href="../../#mount-hollow-triangle"><em>Hollow Triangle</em> film</a> gives the mountain-witness version a spatial and acoustic form.</p>
+        </div>
+      </section>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap reading-width">© 2026 Kuppusamy Ravindran · Static HTML with no cookies, analytics, or third-party trackers.</div>
+  </footer>
+</body>
+</html>
