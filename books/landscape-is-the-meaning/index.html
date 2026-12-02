@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Landscape Is the Meaning: Sangam Poetics, the Geometry of Coherence, and a Field Course in AI — Kuppusamy Ravindran</title>
+  <meta name="description" content="The Landscape Is the Meaning by Kuppusamy Ravindran: Sangam poetics, finite coherence, and a field course in AI. Available in Kindle, paperback, and hardcover.">
+  <link rel="canonical" href="https://irumudikkilli.github.io/books/landscape-is-the-meaning/">
+  <meta property="og:type" content="book">
+  <meta property="og:title" content="The Landscape Is the Meaning — Kuppusamy Ravindran">
+  <meta property="og:description" content="Sangam Poetics, the Geometry of Coherence, and a Field Course in AI.">
+  <meta property="og:url" content="https://irumudikkilli.github.io/books/landscape-is-the-meaning/">
+  <meta property="og:image" content="https://irumudikkilli.github.io/books/assets/landscape-cover.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="../styles.css">
+  <style>
+    .landscape-page .site-header { padding: 26px 0 24px; }
+    .landscape-page .site-header .wrap { display: flex; flex-wrap: wrap; gap: 16px 28px; align-items: center; justify-content: space-between; }
+    .landscape-page .wordmark { color: var(--night-ink); font-size: 1.05rem; font-weight: 600; letter-spacing: 0.01em; text-decoration: none; }
+    .landscape-page .site-header nav { display: flex; flex-wrap: wrap; gap: 14px; font-family: var(--mono); font-size: 0.875rem; letter-spacing: 0.05em; text-transform: uppercase; }
+    .landscape-page .site-header nav a { color: var(--night-muted); text-decoration: none; }
+    .landscape-page .site-header nav a:hover { color: var(--night-ink); }
+    .landscape-page .hero { padding: 72px 0 58px; }
+    .landscape-page .hero-grid { display: grid; grid-template-columns: minmax(230px, 330px) minmax(0, 1fr); gap: clamp(32px, 6vw, 74px); align-items: start; }
+    .landscape-page .hero .cover-frame { max-width: 330px; }
+    .landscape-page .eyebrow { margin: 0 0 12px; color: var(--accent); font-family: var(--mono); font-size: 0.875rem; letter-spacing: 0.12em; text-transform: uppercase; }
+    .landscape-page h1 { margin: 0; font-size: clamp(2.25rem, 5vw, 4.25rem); font-weight: 500; letter-spacing: -0.035em; line-height: 1.03; }
+    .landscape-page h1 .subtitle { display: block; margin-top: 16px; color: var(--muted); font-size: clamp(1.12rem, 2vw, 1.55rem); font-weight: 400; letter-spacing: 0; line-height: 1.28; }
+    .landscape-page .byline { margin: 19px 0 24px; color: var(--muted); font-size: 1.05rem; }
+    .landscape-page .byline a { color: inherit; }
+    .landscape-page .lead { max-width: 49rem; font-size: 1.13rem; line-height: 1.72; }
+    .landscape-page .edition-note { margin: 2px 0 22px; color: var(--muted); font-size: 0.9rem; }
+    .landscape-page .button-group { display: flex; flex-wrap: wrap; gap: 10px; margin: 24px 0 14px; }
+    .landscape-page .button-group .btn { padding: 10px 14px; }
+    .landscape-page .quick-links { display: flex; flex-wrap: wrap; gap: 8px 18px; font-size: 0.9rem; }
+    .landscape-page .quick-links a { white-space: nowrap; }
+    .landscape-page .intro { max-width: 49rem; color: var(--muted); font-size: 1.06rem; }
+    .landscape-page .feature-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 28px; }
+    .landscape-page .feature { background: var(--card); border: 1px solid var(--rule); padding: 18px 19px; }
+    .landscape-page .feature h3 { margin-bottom: 7px; font-family: var(--mono); font-size: 0.875rem; letter-spacing: 0.06em; text-transform: uppercase; }
+    .landscape-page .feature p { margin: 0; color: var(--muted); font-size: 0.94rem; line-height: 1.55; }
+    .landscape-page .reading-section { background: #efeadd; }
+    .landscape-page .reading-grid { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(255px, 0.75fr); gap: 36px; align-items: start; }
+    .landscape-page .reading-grid h2 { margin-bottom: 14px; }
+    .landscape-page .facts { margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--rule); }
+    .landscape-page .facts li { border-bottom: 1px solid var(--rule); padding: 12px 0; color: var(--muted); font-size: 0.92rem; }
+    .landscape-page .facts strong { display: block; color: var(--ink); font-family: var(--mono); font-size: 0.875rem; letter-spacing: 0.06em; text-transform: uppercase; }
+    .landscape-page .companion-card { background: var(--night); color: var(--night-ink); padding: clamp(24px, 4vw, 38px); }
+    .landscape-page .companion-card h2 { color: var(--night-ink); }
+    .landscape-page .companion-card p { color: var(--night-muted); }
+    .landscape-page .companion-card .btn-secondary { background: transparent; border-color: rgba(243, 239, 230, 0.55); color: var(--night-ink); }
+    .landscape-page .companion-card .btn-secondary:hover { background: var(--accent); border-color: var(--accent); color: #fff; }
+    .landscape-page .citation { margin-top: 18px; color: var(--night-muted); font-size: 0.84rem; line-height: 1.5; }
+    .landscape-page .citation a { color: var(--night-ink); }
+    .landscape-page .author-note { max-width: 53rem; }
+    .landscape-page .footer-links { display: flex; flex-wrap: wrap; gap: 8px 16px; margin-top: 10px; }
+    @media (max-width: 820px) {
+      .landscape-page .hero { padding-top: 48px; }
+      .landscape-page .hero-grid, .landscape-page .reading-grid, .landscape-page .feature-grid { grid-template-columns: 1fr; }
+      .landscape-page .hero .cover-frame { max-width: 220px; grid-row: 2; }
+    }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Book",
+    "@id": "https://irumudikkilli.github.io/books/landscape-is-the-meaning/#book",
+    "name": "The Landscape Is the Meaning: Sangam Poetics, the Geometry of Coherence, and a Field Course in AI",
+    "author": {
+      "@type": "Person",
+      "name": "Kuppusamy Ravindran",
+      "sameAs": "https://orcid.org/0009-0006-3808-8863"
+    },
+    "inLanguage": "en",
+    "image": "https://irumudikkilli.github.io/books/assets/landscape-cover.jpg",
+    "url": "https://irumudikkilli.github.io/books/landscape-is-the-meaning/",
+    "workExample": [
+      {
+        "@type": "Book",
+        "bookFormat": "https://schema.org/Paperback",
+        "numberOfPages": 274,
+        "isbn": "9798145954623",
+        "url": "https://www.amazon.com/dp/B0HT52SLC6"
+      },
+      {
+        "@type": "Book",
+        "bookFormat": "https://schema.org/EBook",
+        "identifier": {
+          "@type": "PropertyValue",
+          "propertyID": "ASIN",
+          "value": "B0GX2Y4TB4"
+        },
+        "url": "https://www.amazon.com/dp/B0GX2Y4TB4"
+      },
+      {
+        "@type": "Book",
+        "bookFormat": "https://schema.org/Hardcover",
+        "numberOfPages": 274,
+        "isbn": "9798145977059",
+        "url": "https://www.amazon.com/dp/B0HT518W4P"
+      }
+    ],
+    "citation": {
+      "@type": "SoftwareSourceCode",
+      "name": "One System, Five Landscapes (v1.0.0)",
+      "url": "https://doi.org/10.5281/zenodo.21286512",
+      "identifier": "https://doi.org/10.5281/zenodo.21286512"
+    }
+  }
+  </script>
+</head>
+<body class="landscape-page">
+  <header class="site-header">
+    <div class="wrap">
+      <a class="wordmark" href="../">Kuppusamy Ravindran</a>
+      <nav aria-label="Book navigation">
+        <a href="#about">About the book</a>
+        <a href="#editions">Editions</a>
+        <a href="#companion">Companions</a>
+        <a href="#author-heading">About the author</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="book-title">
+      <div class="wrap hero-grid">
+        <div class="cover-frame">
+          <img src="../assets/landscape-cover.jpg" alt="Front cover of The Landscape Is the Meaning showing five Sangam landscape bands with Tamil labels">
+        </div>
+        <div>
+          <p class="eyebrow">Book · 2026 · 274 pages</p>
+          <h1 id="book-title">The Landscape Is the Meaning<span class="subtitle"> Sangam Poetics, the Geometry of Coherence, and a Field Course in AI</span></h1>
+          <p class="byline">By <a href="https://orcid.org/0009-0006-3808-8863" target="_blank" rel="noopener noreferrer">Kuppusamy Ravindran</a></p>
+          <p class="lead">This is a mathematics book, with definitions, theorems, proofs, and exercises whose full solutions appear at the back. It is also about Tamil poetry composed roughly two thousand years ago. Returning to the poems through mathematics, I found a tradition that made placement part of meaning.</p>
+          <div class="meta-pills" aria-label="Book details">
+            <span class="pill">6 × 9 in · 274 pp.</span>
+            <span class="pill">12 Chapters · 5 Old Roads · 5 AI Field Notebooks</span>
+            <span class="pill">100 Solved Exercises &amp; 25 Lab Notes</span>
+          </div>
+          <div class="button-group" aria-label="Retail editions">
+            <a class="btn btn-primary" href="https://www.amazon.com/dp/B0HT52SLC6" target="_blank" rel="noopener noreferrer">Amazon Paperback</a>
+            <a class="btn btn-primary" href="https://www.amazon.com/dp/B0GX2Y4TB4" target="_blank" rel="noopener noreferrer">Amazon Kindle</a>
+            <a class="btn btn-primary" href="https://www.amazon.com/dp/B0HT518W4P" target="_blank" rel="noopener noreferrer">Amazon Hardcover</a>
+          </div>
+          <div class="quick-links">
+            <a href="../sampler/TheLandscapeIsTheMeaning-Sample.pdf">Read the 13-page sample excerpt (PDF)</a>
+            <a href="../#films">Watch the companion films</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" aria-labelledby="about-heading">
+      <div class="wrap">
+        <p class="section-kicker">The book</p>
+        <h2 id="about-heading">A field course in finite coherence</h2>
+        <p>The five landscapes of classical Tamil love poetry give the book its order: mountain, forest, river cropland, seashore, and the wasteland called <em>pālai</em>.</p>
+        <p class="intro">Each of the five Parts ends with laboratory exercises for a live AI system, testing its responses to finite constraint, witness, repair, and provenance tasks whose requirements readers can check. A three-way contradiction whose pairs all agree is a hollow triangle. Pairwise auditing cannot detect it.</p>
+        <div class="feature-grid">
+          <article class="feature">
+            <h3>Coherence</h3>
+            <p>Mountain at midnight: coherence complexes, nerve intersections, Helly bounds, and the hollow triangle.</p>
+          </article>
+          <article class="feature">
+            <h3>Reliance &amp; repair</h3>
+            <p>Support ports, admissibility layers, active reliance, forbidden mixtures, quotient witnesses, and priced repair.</p>
+          </article>
+          <article class="feature">
+            <h3>Provenance &amp; hiding</h3>
+            <p>Signed clauses, rejection intervals, occurrence provenance, hidden variables, fractional ghosts, and the rational census.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="editions" class="reading-section" aria-labelledby="editions-heading">
+      <div class="wrap reading-grid">
+        <div>
+          <p class="section-kicker">Read a sample</p>
+          <h2 id="editions-heading">Begin with Chapter 1 and Field Notebook I</h2>
+          <p>In the sample, Chapter 1 (printed pages 20–27) appears beside Field Notebook I (pages 48–51). Readers can try Example 1.2 on paper, then take the same question to an AI system in Labs 1.1 and 1.2.</p>
+          <p><a class="btn btn-secondary" href="../sampler/TheLandscapeIsTheMeaning-Sample.pdf">Open the sample excerpt (PDF, 13 pp.)</a></p>
+        </div>
+        <div>
+          <p class="section-kicker">Edition details</p>
+          <ul class="facts">
+            <li><strong>Paperback</strong>ISBN 979-8-14595-462-3 · <a href="https://www.amazon.com/dp/B0HT52SLC6" target="_blank" rel="noopener noreferrer">Amazon</a></li>
+            <li><strong>Kindle eBook</strong>ASIN B0GX2Y4TB4 · <a href="https://www.amazon.com/dp/B0GX2Y4TB4" target="_blank" rel="noopener noreferrer">Amazon</a></li>
+            <li><strong>Hardcover</strong>ISBN 9798145977059 · <a href="https://www.amazon.com/dp/B0HT518W4P" target="_blank" rel="noopener noreferrer">Amazon</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="companion" aria-labelledby="companion-heading">
+      <div class="wrap companion-card">
+        <p class="section-kicker">Companion materials</p>
+        <h2 id="companion-heading">Films and executable work</h2>
+        <p>Two short films accompany <em>The Landscape Is the Meaning</em>: <em>Five Failures</em> and <em>The Hollow Triangle (The Kurinji Courtyard)</em>. The films, their disclosures, and the full timestamped transcript for <em>Five Failures</em> are available on the Books &amp; Companion Films page.</p>
+        <p><a class="btn btn-secondary" href="../#films">Open companion films</a></p>
+        <p class="citation">Executable companion: <a href="https://doi.org/10.5281/zenodo.21286512" target="_blank" rel="noopener noreferrer"><em>One System, Five Landscapes</em> (v1.0.0), doi:10.5281/zenodo.21286512</a>.</p>
+      </div>
+    </section>
+
+    <section aria-labelledby="author-heading">
+      <div class="wrap author-note">
+        <p class="section-kicker">About the author</p>
+        <h2 id="author-heading">Kuppusamy Ravindran</h2>
+        <p>Kuppusamy Ravindran studied mathematics at the University of Madras and completed graduate degrees in mathematics at the University of Oklahoma and Kansas State University, receiving his PhD in 1996. His research has spanned finite structures for compatibility, obstruction, repair, and retained information.</p>
+        <p class="footer-links"><a href="https://orcid.org/0009-0006-3808-8863" target="_blank" rel="noopener noreferrer">ORCID: 0009-0006-3808-8863</a><a href="https://www.amazon.com/author/kuppusamy-ravindran" target="_blank" rel="noopener noreferrer">Author on Amazon</a><a href="../">Books &amp; companion films</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">© 2026 Kuppusamy Ravindran · Static HTML with no cookies, analytics, or third-party trackers.</div>
+  </footer>
+</body>
+</html>
